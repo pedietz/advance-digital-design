@@ -58,4 +58,3 @@ def resp_freq(filt, Ts, Nfreqs):
         A.append(afout.sum()/len(afout))
 
     return [H,A,list(np.squeeze(np.array(freqs)))]
-    

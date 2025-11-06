@@ -1,0 +1,4 @@
+Time resolution is 1 ps
+WARNING: Too many words specified in data file /home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/debug/ram_init16.txt
+WARNING: Too many words specified in data file /home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/debug/ram_init16.txt
+$finish called at time : 214 us : File "/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/top_phy/tb_top_phy_all.v" Line 52

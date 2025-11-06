@@ -1,0 +1,390 @@
+
+*** Running vivado
+    with args -log top_phy_all.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source top_phy_all.tcl
+
+
+****** Vivado v2024.2.2 (64-bit)
+  **** SW Build 6060944 on Thu Mar 06 19:10:09 MST 2025
+  **** IP Build 6050500 on Thu Mar  6 23:33:39 MST 2025
+  **** SharedData Build 6060542 on Thu Mar 06 10:31:07 MST 2025
+  **** Start of session at: Tue Oct 21 00:27:07 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source top_phy_all.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/opt/Xilinx/Vivado/2024.2/data/ip'.
+Command: synth_design -top top_phy_all -part xc7a35ticsg324-1L
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Device 21-403] Loading part xc7a35ticsg324-1L
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 185692
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1897.551 ; gain = 418.828 ; free physical = 889 ; free virtual = 26671
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'top_phy_all' [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/top_phy/top_phy_all.v:15]
+INFO: [Synth 8-6157] synthesizing module 'prbsx' [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/parallel_prbs_gen/prbsx.v:8]
+	Parameter NB_PRBS bound to: 9 - type: integer 
+	Parameter PRBS_LOW_ORDER bound to: 5 - type: integer 
+	Parameter PRBS_HIGH_ORDER bound to: 9 - type: integer 
+	Parameter PRBS_SEED bound to: 9'b110101010 
+INFO: [Synth 8-6155] done synthesizing module 'prbsx' (0#1) [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/parallel_prbs_gen/prbsx.v:8]
+INFO: [Synth 8-6157] synthesizing module 'prbsx__parameterized0' [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/parallel_prbs_gen/prbsx.v:8]
+	Parameter NB_PRBS bound to: 9 - type: integer 
+	Parameter PRBS_LOW_ORDER bound to: 5 - type: integer 
+	Parameter PRBS_HIGH_ORDER bound to: 9 - type: integer 
+	Parameter PRBS_SEED bound to: 9'b111111110 
+INFO: [Synth 8-6155] done synthesizing module 'prbsx__parameterized0' (0#1) [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/parallel_prbs_gen/prbsx.v:8]
+INFO: [Synth 8-6157] synthesizing module 'tx_srrc' [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/srrc/tx_srrc.v:8]
+	Parameter NUM_COEF bound to: 512 - type: integer 
+	Parameter DATA_BUFFER_LEN bound to: 8 - type: integer 
+	Parameter NB_COEF bound to: 14 - type: integer 
+	Parameter NBF_COEF bound to: 12 - type: integer 
+	Parameter NB_OUT_SRRC bound to: 14 - type: integer 
+	Parameter NBF_OUT_SRRC bound to: 12 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'tx_srrc' (0#1) [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/srrc/tx_srrc.v:8]
+INFO: [Synth 8-6157] synthesizing module 'tx_fcsg' [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/srrc/tx_fcsg.v:8]
+WARNING: [Synth 8-5974] attribute "use_dsp48" has been deprecated, please use "use_dsp" instead 
+INFO: [Synth 8-6155] done synthesizing module 'tx_fcsg' (0#1) [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/srrc/tx_fcsg.v:8]
+INFO: [Synth 8-6157] synthesizing module 'ram_save' [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/debug/ram_save.v:8]
+	Parameter NB_ADDR bound to: 10 - type: integer 
+	Parameter NB_DATA bound to: 16 - type: integer 
+	Parameter INIT_FILE bound to: /home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/debug/ram_init16.txt - type: string 
+INFO: [Synth 8-6157] synthesizing module 'ram_fsm' [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/debug/ram_fsm.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'ram_fsm' (0#1) [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/debug/ram_fsm.v:9]
+INFO: [Synth 8-6157] synthesizing module 'bram' [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/debug/bram.v:9]
+	Parameter NB_ADDR bound to: 10 - type: integer 
+	Parameter NB_DATA bound to: 16 - type: integer 
+	Parameter INIT_FILE bound to: /home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/debug/ram_init16.txt - type: string 
+INFO: [Synth 8-3876] $readmem data file '/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/debug/ram_init16.txt' is read successfully [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/debug/bram.v:43]
+INFO: [Synth 8-6155] done synthesizing module 'bram' (0#1) [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/debug/bram.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'ram_save' (0#1) [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/debug/ram_save.v:8]
+INFO: [Synth 8-6157] synthesizing module 'vio' [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/multi-rate/multi-rate.gen/sources_1/bd/vio/synth/vio.v:13]
+INFO: [Synth 8-6157] synthesizing module 'vio_vio_0_0' [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/multi-rate/multi-rate.runs/synth_1/.Xil/Vivado-185601-pop-os/realtime/vio_vio_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'vio_vio_0_0' (0#1) [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/multi-rate/multi-rate.runs/synth_1/.Xil/Vivado-185601-pop-os/realtime/vio_vio_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'vio' (0#1) [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/multi-rate/multi-rate.gen/sources_1/bd/vio/synth/vio.v:13]
+WARNING: [Synth 8-4446] all outputs are unconnected for this instance and logic may be removed [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/top_phy/top_phy_all.v:237]
+INFO: [Synth 8-6157] synthesizing module 'ila' [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/multi-rate/multi-rate.gen/sources_1/bd/ila/synth/ila.v:13]
+WARNING: [Synth 8-4446] all outputs are unconnected for this instance and logic may be removed [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/multi-rate/multi-rate.gen/sources_1/bd/ila/synth/ila.v:32]
+INFO: [Synth 8-6157] synthesizing module 'ila_ila_0_0' [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/multi-rate/multi-rate.runs/synth_1/.Xil/Vivado-185601-pop-os/realtime/ila_ila_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ila_ila_0_0' (0#1) [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/multi-rate/multi-rate.runs/synth_1/.Xil/Vivado-185601-pop-os/realtime/ila_ila_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ila' (0#1) [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/multi-rate/multi-rate.gen/sources_1/bd/ila/synth/ila.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'top_phy_all' (0#1) [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/top_phy/top_phy_all.v:15]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'vio_0'. This will prevent further optimization [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/multi-rate/multi-rate.gen/sources_1/bd/vio/synth/vio.v:53]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'u_ila'. This will prevent further optimization [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/top_phy/top_phy_all.v:237]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'ila_0'. This will prevent further optimization [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/multi-rate/multi-rate.gen/sources_1/bd/ila/synth/ila.v:32]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 1976.488 ; gain = 497.766 ; free physical = 802 ; free virtual = 26585
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 1976.488 ; gain = 497.766 ; free physical = 802 ; free virtual = 26585
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 1976.488 ; gain = 497.766 ; free physical = 802 ; free virtual = 26585
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.01 . Memory (MB): peak = 1976.488 ; gain = 0.000 ; free physical = 802 ; free virtual = 26585
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/multi-rate/multi-rate.gen/sources_1/bd/ila/ip/ila_ila_0_0/ila_ila_0_0/ila_ila_0_0_in_context.xdc] for cell 'u_ila/ila_0'
+Finished Parsing XDC File [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/multi-rate/multi-rate.gen/sources_1/bd/ila/ip/ila_ila_0_0/ila_ila_0_0/ila_ila_0_0_in_context.xdc] for cell 'u_ila/ila_0'
+Parsing XDC File [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/multi-rate/multi-rate.gen/sources_1/bd/vio/ip/vio_vio_0_0/vio_vio_0_0/vio_vio_0_0_in_context.xdc] for cell 'u_vio/vio_0'
+Finished Parsing XDC File [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/multi-rate/multi-rate.gen/sources_1/bd/vio/ip/vio_vio_0_0/vio_vio_0_0/vio_vio_0_0_in_context.xdc] for cell 'u_vio/vio_0'
+Parsing XDC File [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/multi-rate/multi-rate.srcs/constrs_1/imports/rtl2025/Arty_Master_tx.xdc]
+Finished Parsing XDC File [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/multi-rate/multi-rate.srcs/constrs_1/imports/rtl2025/Arty_Master_tx.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/multi-rate/multi-rate.srcs/constrs_1/imports/rtl2025/Arty_Master_tx.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_phy_all_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/top_phy_all_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/multi-rate/multi-rate.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/multi-rate/multi-rate.runs/synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2109.297 ; gain = 0.000 ; free physical = 790 ; free virtual = 26573
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2109.297 ; gain = 0.000 ; free physical = 790 ; free virtual = 26573
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:23 ; elapsed = 00:00:23 . Memory (MB): peak = 2109.297 ; gain = 630.574 ; free physical = 732 ; free virtual = 26515
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35ticsg324-1L
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:23 ; elapsed = 00:00:23 . Memory (MB): peak = 2117.301 ; gain = 638.578 ; free physical = 732 ; free virtual = 26515
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property KEEP_HIERARCHY = SOFT for u_ila. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for u_ila/ila_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for u_vio. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for u_vio/vio_0. (constraint file  auto generated constraint).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:23 ; elapsed = 00:00:23 . Memory (MB): peak = 2117.301 ; gain = 638.578 ; free physical = 732 ; free virtual = 26515
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:23 ; elapsed = 00:00:24 . Memory (MB): peak = 2117.301 ; gain = 638.578 ; free physical = 716 ; free virtual = 26500
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   21 Bit       Adders := 4     
+	   2 Input   21 Bit       Adders := 2     
+	   2 Input   10 Bit       Adders := 3     
+	   2 Input    6 Bit       Adders := 2     
+	   2 Input    3 Bit       Adders := 2     
++---XORs : 
+	   2 Input      1 Bit         XORs := 2     
++---Registers : 
+	               21 Bit    Registers := 2     
+	               16 Bit    Registers := 4     
+	               10 Bit    Registers := 8     
+	                9 Bit    Registers := 2     
+	                8 Bit    Registers := 4     
+	                6 Bit    Registers := 2     
+	                3 Bit    Registers := 2     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 10    
++---RAMs : 
+	              16K Bit	(1024 X 16 bit)          RAMs := 2     
++---Muxes : 
+	   2 Input   21 Bit        Muxes := 4     
+	   2 Input   14 Bit        Muxes := 4     
+	   2 Input   10 Bit        Muxes := 1     
+	   2 Input    8 Bit        Muxes := 2     
+	   2 Input    2 Bit        Muxes := 2     
+	   2 Input    1 Bit        Muxes := 20    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+DSP Report: Generating DSP u_tx_fcsg/period_counter0, operation Mode is: C'+1.
+DSP Report: register u_tx_fcsg/period_counter_reg is absorbed into DSP u_tx_fcsg/period_counter0.
+DSP Report: operator u_tx_fcsg/period_counter0 is absorbed into DSP u_tx_fcsg/period_counter0.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:29 ; elapsed = 00:00:30 . Memory (MB): peak = 2117.301 ; gain = 638.578 ; free physical = 645 ; free virtual = 26434
+---------------------------------------------------------------------------------
+ Sort Area is  u_tx_fcsg/period_counter0_0 : 0 0 : 28 28 : Used 1 time 100
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++------------+------------------------+---------------+----------------+
+|Module Name | RTL Object             | Depth x Width | Implemented As | 
++------------+------------------------+---------------+----------------+
+|tx_srrc     | shift_coef             | 64x80         | LUT            | 
+|top_phy_all | u_tx_srrc_I/shift_coef | 64x80         | LUT            | 
++------------+------------------------+---------------+----------------+
+
+
+Block RAM: Preliminary Mapping Report (see note below)
++----------------------+------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name           | RTL Object | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++----------------------+------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|\u_ram_save_I/u_bram  | ram_reg    | 1 K x 16(READ_FIRST)   | W |   | 1 K x 16(WRITE_FIRST)  |   | R | Port A and B     | 1      | 0      | 
+|\u_ram_save_Q/u_bram  | ram_reg    | 1 K x 16(READ_FIRST)   | W |   | 1 K x 16(WRITE_FIRST)  |   | R | Port A and B     | 1      | 0      | 
++----------------------+------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|tx_fcsg     | C'+1        | -      | -      | 10     | -      | 10     | -    | -    | 1    | -    | -     | 0    | 0    | 
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:39 ; elapsed = 00:00:40 . Memory (MB): peak = 2198.301 ; gain = 719.578 ; free physical = 478 ; free virtual = 26263
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:42 ; elapsed = 00:00:42 . Memory (MB): peak = 2247.355 ; gain = 768.633 ; free physical = 420 ; free virtual = 26204
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++----------------------+------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name           | RTL Object | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++----------------------+------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|\u_ram_save_I/u_bram  | ram_reg    | 1 K x 16(READ_FIRST)   | W |   | 1 K x 16(WRITE_FIRST)  |   | R | Port A and B     | 1      | 0      | 
+|\u_ram_save_Q/u_bram  | ram_reg    | 1 K x 16(READ_FIRST)   | W |   | 1 K x 16(WRITE_FIRST)  |   | R | Port A and B     | 1      | 0      | 
++----------------------+------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance u_ram_save_I/u_bram/ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_ram_save_Q/u_bram/ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:42 ; elapsed = 00:00:43 . Memory (MB): peak = 2247.355 ; gain = 768.633 ; free physical = 420 ; free virtual = 26204
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:48 ; elapsed = 00:00:48 . Memory (MB): peak = 2383.168 ; gain = 904.445 ; free physical = 483 ; free virtual = 26231
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:48 ; elapsed = 00:00:48 . Memory (MB): peak = 2383.168 ; gain = 904.445 ; free physical = 483 ; free virtual = 26231
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:48 ; elapsed = 00:00:48 . Memory (MB): peak = 2383.168 ; gain = 904.445 ; free physical = 482 ; free virtual = 26231
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:48 ; elapsed = 00:00:48 . Memory (MB): peak = 2383.168 ; gain = 904.445 ; free physical = 482 ; free virtual = 26231
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:48 ; elapsed = 00:00:48 . Memory (MB): peak = 2386.137 ; gain = 907.414 ; free physical = 482 ; free virtual = 26231
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:48 ; elapsed = 00:00:48 . Memory (MB): peak = 2386.137 ; gain = 907.414 ; free physical = 482 ; free virtual = 26231
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++------------+---------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name | RTL Name                  | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++------------+---------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|top_phy_all | u_prbsx_ber_Q/data_reg[8] | 4      | 2     | YES          | NO                 | YES               | 2      | 0       | 
++------------+---------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|tx_fcsg     | C'+1        | -      | -      | 10     | -      | 10     | -    | -    | 1    | -    | -     | 0    | 0    | 
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++------+--------------+----------+
+|      |BlackBox name |Instances |
++------+--------------+----------+
+|1     |vio_vio_0_0   |         1|
+|2     |ila_ila_0_0   |         1|
++------+--------------+----------+
+
+Report Cell Usage: 
++------+----------+------+
+|      |Cell      |Count |
++------+----------+------+
+|1     |ila_ila_0 |     1|
+|2     |vio_vio_0 |     1|
+|3     |BUFG      |     1|
+|4     |CARRY4    |    60|
+|5     |DSP48E1   |     1|
+|6     |LUT1      |     6|
+|7     |LUT2      |    61|
+|8     |LUT3      |   149|
+|9     |LUT4      |    14|
+|10    |LUT5      |   128|
+|11    |LUT6      |   154|
+|12    |MUXF7     |     4|
+|13    |RAMB18E1  |     2|
+|14    |SRL16E    |     2|
+|15    |FDRE      |   278|
+|16    |FDSE      |    10|
+|17    |IBUF      |     1|
++------+----------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:48 ; elapsed = 00:00:48 . Memory (MB): peak = 2386.137 ; gain = 907.414 ; free physical = 482 ; free virtual = 26231
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:45 ; elapsed = 00:00:46 . Memory (MB): peak = 2386.137 ; gain = 774.605 ; free physical = 475 ; free virtual = 26223
+Synthesis Optimization Complete : Time (s): cpu = 00:00:48 ; elapsed = 00:00:49 . Memory (MB): peak = 2386.145 ; gain = 907.414 ; free physical = 475 ; free virtual = 26223
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2386.145 ; gain = 0.000 ; free physical = 577 ; free virtual = 26325
+INFO: [Netlist 29-17] Analyzing 67 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2410.148 ; gain = 0.000 ; free physical = 574 ; free virtual = 26322
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 2948ab1
+INFO: [Common 17-83] Releasing license: Synthesis
+48 Infos, 4 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:04 ; elapsed = 00:01:01 . Memory (MB): peak = 2410.148 ; gain = 971.184 ; free physical = 574 ; free virtual = 26322
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1649.852; main = 1591.537; forked = 266.467
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3155.328; main = 2410.152; forked = 946.008
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2434.160 ; gain = 0.000 ; free physical = 574 ; free virtual = 26322
+INFO: [Common 17-1381] The checkpoint '/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/multi-rate/multi-rate.runs/synth_1/top_phy_all.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file top_phy_all_utilization_synth.rpt -pb top_phy_all_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Oct 21 00:28:16 2025...

@@ -1,0 +1,10 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../rtl2025/srrc" --include "../../../../../rtl2025/include" --include "../../../../../rtl2025/parallel_prbs_gen" --include "../../../../../rtl2025/debug" --include "../../../../../rtl2025/top_phy" \
+"../../../../../rtl2025/top_phy/top_phy_all.v" \
+"../../../../../rtl2025/top_phy/tb_top_phy_all.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

@@ -186,7 +186,9 @@ class DeFixedInt(object):
   to the actual value of the class.
 
   The class supports the read only property width, which returns the
-  used bit width. The bit width  is integer width + fractional width + 1.
+  used bit width. The bit width  is integer width + fractional width + 1. 
+  
+
   '''
 
   __slots__ = ('__intWidth', '__fractWidth','__signedMode', '__roundMode','__saturateMode', '__value')
@@ -221,8 +223,9 @@ class DeFixedInt(object):
                           'trunc'       - truncate the result
                           'round_even'  - round the result to the nearest even value
                           'round'       - round the result
+                          
     '''
-    
+   
     # Test for proper parameter
     # Setting the value will be tested through the property function
     if(intWidth < 0):
@@ -251,17 +254,22 @@ class DeFixedInt(object):
     self.__saturateMode = saturateMode
     self.__signedMode= signedMode
     self._setValue(0)
+
     
-  ######################################################################
+    
+    
+   
+  ###################################################################### 
   # properties
-  ######################################################################
+  ###################################################################### 
+
   
+
   def _getValue(self):
     '''
     Return the value
     '''
     return self.__value
-    
   def _setValue(self, value):
     '''
     Allow to set the value
@@ -270,7 +278,6 @@ class DeFixedInt(object):
                       float value will be scaled based on the fractional
                       width
     '''
-    
     if((self.signedMode == 'U') and (value<0)):
         raise(ValueError, "While in Unsigned Mode, value must be greater than 0")
     
@@ -290,6 +297,7 @@ class DeFixedInt(object):
   def _getFloatValue(self):
     return self._toFloat()
   fValue = property(_getFloatValue)
+
   
   def _getIntWidth(self):
     return self.__intWidth+1 
@@ -316,7 +324,7 @@ class DeFixedInt(object):
         return "U(%d,%d)" % (self.intWidth+ self.fractWidth, self.fractWidth)
   rep = property(_getRep)
 
-#### NO TOCAR EL INTVALUE SOLO USAR PARA LOGUEO (Genaro) ####
+#### NO TOCAR EL INTVALUE SOLO USAR PARA LOGUEO (Genaro)####
 ### MODIFICADO: SE TUVO EN CUENTA QUE INTWIDTH ES LA PARTE ENTERA + EL SIGNO----> SE SACO UN +1 QUE DEMAS###
   def _getIntValue(self):
     '''Return Int value without sign'''
@@ -439,6 +447,8 @@ class DeFixedInt(object):
 #    else:
 #      raise TypeError, "DeFixedInt item/slice index must be integer"
 
+    
+
   def __repr__(self):
     '''
     Se llama automaticamente cuando print objeto
@@ -453,8 +463,9 @@ class DeFixedInt(object):
         str += " (%.3f)" % (self.fValue)
         str += " U(%d,%d)>" % (self.__intWidth+self.__fractWidth+1, self.__fractWidth)
         return str
-        
-  def __str__(self):  
+
+  def __str__(self):
+
     if (self.signedMode == 'S'):
         str = "<%d" % (self.__value)
         str += " (%.3f)" % (self.fValue)
@@ -465,7 +476,8 @@ class DeFixedInt(object):
         str += " (%.3f)" % (self.fValue)
         str += " U(%d,%d)>" % (self.__intWidth+self.__fractWidth+1, self.__fractWidth)
         return str
-                
+        
+        
   def __hex__(self):
     '''Return the hex representation of the value.
 
@@ -600,6 +612,9 @@ class DeFixedInt(object):
       
       return resp
       
+      
+
+
   def __mul__(self, other):
     '''Fixed Point multiplication
 
@@ -717,7 +732,7 @@ class DeFixedInt(object):
 
     return retValue
 
-  def assign(self, aux):
+  def assign(self,aux):
      self.value=aux.fValue
 
   def __sub__(self, other):

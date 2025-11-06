@@ -11,30 +11,30 @@
 
 module filtro_fir
     #(
-         parameter NB_INPUT   = 8, //! NB of input
-         parameter NBF_INPUT  = 7, //! NBF of input
-         parameter NB_OUTPUT  = 8, //! NB of output
-         parameter NBF_OUTPUT = 7, //! NBF of output
-         parameter NB_COEFF   = 8, //! NB of Coefficients
-         parameter NBF_COEFF  = 7  //! NBF of Coefficients
-     )
-     (
-         output signed [NB_OUTPUT-1:0] o_os_data, //! Output Sample
-         input  signed [NB_INPUT -1:0] i_is_data, //! Input Sample
-         input                         i_en     , //! Enable
-         input                         i_srst   , //! Reset
-         input                         clk        //! Clock
-     );
-
+        parameter NB_INPUT   = 8, //! NB of input
+        parameter NBF_INPUT  = 7, //! NBF of input
+        parameter NB_OUTPUT  = 8, //! NB of output
+        parameter NBF_OUTPUT = 7, //! NBF of output
+        parameter NB_COEFF   = 8, //! NB of Coefficients
+        parameter NBF_COEFF  = 7  //! NBF of Coefficients
+    )
+    (
+        output signed [NB_OUTPUT-1:0] o_os_data, //! Output Sample
+        input  signed [NB_INPUT -1:0] i_is_data, //! Input Sample
+        input                         i_en     , //! Enable
+        input                         i_srst   , //! Reset
+        input                         clk        //! Clock
+    );
+    
     localparam NB_ADD     = NB_COEFF  + NB_INPUT + 2;
     localparam NBF_ADD    = NBF_COEFF + NBF_INPUT;
     localparam NBI_ADD    = NB_ADD    - NBF_ADD;
     localparam NBI_OUTPUT = NB_OUTPUT - NBF_OUTPUT;
-    localparam NB_SAT     = (NBI_ADD) - (NBI_OUTPUT);
+    localparam NB_SAT     = NBI_ADD - NBI_OUTPUT;
 
     //! Internal Signals
     reg  signed [NB_INPUT         -1:0] register [3:1]; //! Matrix for registers
-    wire signed [         NB_COEFF-1:0] coeff    [3:0]; //! Matrir for Coefficients
+    wire signed [         NB_COEFF-1:0] coeff    [3:0]; //! Matrix for Coefficients
     wire signed [NB_INPUT+NB_COEFF-1:0] prod     [3:0]; //! Partial Products
 
     assign coeff[0] = 8'b1000_0000;

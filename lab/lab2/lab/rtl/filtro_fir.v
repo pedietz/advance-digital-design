@@ -2,7 +2,7 @@ module filtro_fir
   #(
     parameter WW_INPUT  = 8,
     parameter WW_OUTPUT = 8
-    ) 
+    )
    (
     input 			  clk,
     input 			  i_en,
@@ -17,19 +17,19 @@ module filtro_fir
   localparam WW_COEFF = 8;
 
   // Internal Signals
-   reg  signed [WW_INPUT           -1:0] register [14:1];
-   wire signed [         WW_COEFF  -1:0] coeff    [14:0];
-   wire signed [WW_INPUT+WW_COEFF  -1:0] prod     [14:0];
-   wire signed [WW_INPUT+WW_COEFF+1-1:0] sum      [8:1]; 
-   wire signed [WW_INPUT+WW_COEFF+2-1:0] sum1     [4:1]; 
-   wire signed [WW_INPUT+WW_COEFF+3-1:0] sum2     [2:1]; 
-   wire signed [WW_INPUT+WW_COEFF+4-1:0] sum3; 
-   reg signed [WW_INPUT+WW_COEFF   -1:0] prod_d   [14:0];
-   reg signed [WW_INPUT+WW_COEFF+4 -1:0] sum3_d;
-   reg signed [WW_INPUT+WW_COEFF+1 -1:0] sum_d    [8:1];
+   reg  signed [WW_INPUT                -1 : 0] register [14:1];
+   wire signed [           WW_COEFF     -1 : 0] coeff    [14:0];
+   wire signed [WW_INPUT + WW_COEFF     -1 : 0] prod     [14:0];
+   wire signed [WW_INPUT + WW_COEFF + 1 -1 : 0] sum      [ 8:1]; 
+   wire signed [WW_INPUT + WW_COEFF + 2 -1 : 0] sum1     [ 4:1]; 
+   wire signed [WW_INPUT + WW_COEFF + 3 -1 : 0] sum2     [ 2:1]; 
+   wire signed [WW_INPUT + WW_COEFF + 4 -1 : 0] sum3           ; 
+   reg  signed [WW_INPUT + WW_COEFF     -1 : 0] prod_d   [14:0];
+   reg  signed [WW_INPUT + WW_COEFF + 4 -1 : 0] sum3_d         ;
+   reg  signed [WW_INPUT + WW_COEFF + 1 -1 : 0] sum_d    [ 8:1];
 
 
-  // Coeffs c = [-1 1/2 -1/4 1/8]
+  // Coeffs
     assign coeff[ 0] = 8'hFF;
     assign coeff[ 1] = 8'hFF;
     assign coeff[ 2] = 8'hFF;
@@ -78,8 +78,7 @@ module filtro_fir
         register[11] <= register[10];
         register[12] <= register[11];
         register[13] <= register[12];
-	    register[14] <= register[13];
-
+	      register[14] <= register[13];
       end
     end
   end
@@ -118,7 +117,6 @@ module filtro_fir
     prod_d[13] <= prod[13];
     prod_d[14] <= prod[14];
   end
-  
 
   // Adders
   assign sum[ 1] = prod_d[ 0] + prod_d[ 1];//16.12 + 16.12 = 17.12
@@ -127,7 +125,7 @@ module filtro_fir
   assign sum[ 3] = prod_d[ 4] + prod_d[ 5];
   assign sum[ 4] = prod_d[ 6] + prod_d[ 7];
 
-  assign sum[ 5] = prod_d[08] + prod_d[ 9];
+  assign sum[ 5] = prod_d[ 8] + prod_d[ 9];
   assign sum[ 6] = prod_d[10] + prod_d[11];
 
   assign sum[ 7] = prod_d[12] + prod_d[13];
@@ -156,7 +154,7 @@ module filtro_fir
 
   always@(posedge clk)
     sum3_d <= sum3;
-      
+
   SatTruncFP
 	inst_SatTruncFP_dataB
 	(
@@ -164,5 +162,4 @@ module filtro_fir
 	  .o_data(	o_data	)
 	);
 	
-
 endmodule

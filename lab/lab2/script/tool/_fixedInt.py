@@ -231,7 +231,6 @@ class DeFixedInt(object):
     if(intWidth < 0):
         if(abs(intWidth)>=fractWidth):
             raise(ValueError, "Integer width needs to be >= -fractWidth!")
-        
     if(fractWidth < 0):
       raise(ValueError, "Fractional width needs to be >= 0!")
 
@@ -271,7 +270,6 @@ class DeFixedInt(object):
     Return the value
     '''
     return self.__value
-  
   def _setValue(self, value):
     '''
     Allow to set the value
@@ -294,34 +292,28 @@ class DeFixedInt(object):
       print("unkown type: ", type(value))
 
     self._overflowCheck()
-  
   value = property(_getValue, _setValue)
 
   def _getFloatValue(self):
     return self._toFloat()
-  
   fValue = property(_getFloatValue)
 
   
   def _getIntWidth(self):
     return self.__intWidth+1 
-  
   intWidth = property(_getIntWidth)
 
   def _getFractWidth(self):
     return self.__fractWidth
-  
   fractWidth = property(_getFractWidth)
 
   def _getWidth(self):
     '''width property'''
     return  self.__intWidth + self.__fractWidth + 1 
-  
   width = property(_getWidth)
   
   def _getSignedMode(self):
     return self.__signedMode
-  
   signedMode = property(_getSignedMode) 
 
   def _getRep(self):

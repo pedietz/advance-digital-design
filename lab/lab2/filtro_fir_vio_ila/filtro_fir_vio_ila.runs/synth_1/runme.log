@@ -1,0 +1,387 @@
+
+*** Running vivado
+    with args -log top_design.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source top_design.tcl
+
+
+****** Vivado v2024.2.2 (64-bit)
+  **** SW Build 6060944 on Thu Mar 06 19:10:09 MST 2025
+  **** IP Build 6050500 on Thu Mar  6 23:33:39 MST 2025
+  **** SharedData Build 6060542 on Thu Mar 06 10:31:07 MST 2025
+  **** Start of session at: Sun Oct 26 15:04:33 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source top_design.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/opt/Xilinx/Vivado/2024.2/data/ip'.
+Command: synth_design -top top_design -part xc7a35ticsg324-1L
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Device 21-403] Loading part xc7a35ticsg324-1L
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 77158
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1897.875 ; gain = 419.828 ; free physical = 464 ; free virtual = 27020
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'top_design' [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.srcs/sources_1/imports/rtl/top_design.v:1]
+INFO: [Synth 8-6157] synthesizing module 'signal_generator' [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.srcs/sources_1/imports/rtl/signal_generator.v:1]
+CRITICAL WARNING: [Synth 8-4445] could not open $readmem data file 'mem.hex'; please make sure the file is added to project and has read permission, ignoring [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.srcs/sources_1/imports/rtl/signal_generator.v:26]
+INFO: [Synth 8-6155] done synthesizing module 'signal_generator' (0#1) [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.srcs/sources_1/imports/rtl/signal_generator.v:1]
+INFO: [Synth 8-6157] synthesizing module 'filtro_fir' [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.srcs/sources_1/imports/rtl/filtro_fir.v:1]
+INFO: [Synth 8-6157] synthesizing module 'SatTruncFP' [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.srcs/sources_1/imports/rtl/SatTruncFP.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'SatTruncFP' (0#1) [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.srcs/sources_1/imports/rtl/SatTruncFP.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'filtro_fir' (0#1) [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.srcs/sources_1/imports/rtl/filtro_fir.v:1]
+WARNING: [Synth 8-4446] all outputs are unconnected for this instance and logic may be removed [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.srcs/sources_1/imports/rtl/top_design.v:44]
+INFO: [Synth 8-6157] synthesizing module 'ila' [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.gen/sources_1/bd/ila/synth/ila.v:13]
+WARNING: [Synth 8-4446] all outputs are unconnected for this instance and logic may be removed [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.gen/sources_1/bd/ila/synth/ila.v:26]
+INFO: [Synth 8-6157] synthesizing module 'ila_ila_0_0' [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.runs/synth_1/.Xil/Vivado-77108-pop-os/realtime/ila_ila_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ila_ila_0_0' (0#1) [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.runs/synth_1/.Xil/Vivado-77108-pop-os/realtime/ila_ila_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ila' (0#1) [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.gen/sources_1/bd/ila/synth/ila.v:13]
+INFO: [Synth 8-6157] synthesizing module 'vio' [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.gen/sources_1/bd/vio/synth/vio.v:13]
+INFO: [Synth 8-6157] synthesizing module 'vio_vio_0_0' [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.runs/synth_1/.Xil/Vivado-77108-pop-os/realtime/vio_vio_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'vio_vio_0_0' (0#1) [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.runs/synth_1/.Xil/Vivado-77108-pop-os/realtime/vio_vio_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'vio' (0#1) [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.gen/sources_1/bd/vio/synth/vio.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'top_design' (0#1) [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.srcs/sources_1/imports/rtl/top_design.v:1]
+WARNING: [Synth 8-6014] Unused sequential element counter_reg was removed.  [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.srcs/sources_1/imports/rtl/signal_generator.v:32]
+WARNING: [Synth 8-3848] Net data in module/entity signal_generator does not have driver. [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.srcs/sources_1/imports/rtl/signal_generator.v:22]
+WARNING: [Synth 8-6014] Unused sequential element prod_d_reg[3] was removed.  [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.srcs/sources_1/imports/rtl/filtro_fir.v:103]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'u_ilaDDA'. This will prevent further optimization [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.srcs/sources_1/imports/rtl/top_design.v:44]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'ila_0'. This will prevent further optimization [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.gen/sources_1/bd/ila/synth/ila.v:26]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'vio_0'. This will prevent further optimization [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.gen/sources_1/bd/vio/synth/vio.v:29]
+WARNING: [Synth 8-7129] Port i_data[5] in module SatTruncFP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port i_data[4] in module SatTruncFP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port i_data[3] in module SatTruncFP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port i_data[2] in module SatTruncFP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port i_data[1] in module SatTruncFP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port i_data[0] in module SatTruncFP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port o_signal[7] in module signal_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port o_signal[6] in module signal_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port o_signal[5] in module signal_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port o_signal[4] in module signal_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port o_signal[3] in module signal_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port o_signal[2] in module signal_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port o_signal[1] in module signal_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port o_signal[0] in module signal_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port i_clock in module signal_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port i_reset in module signal_generator is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 1975.812 ; gain = 497.766 ; free physical = 699 ; free virtual = 27033
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 1984.719 ; gain = 506.672 ; free physical = 699 ; free virtual = 27033
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 1984.719 ; gain = 506.672 ; free physical = 699 ; free virtual = 27033
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1984.719 ; gain = 0.000 ; free physical = 699 ; free virtual = 27033
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.gen/sources_1/bd/vio/ip/vio_vio_0_0/vio_vio_0_0/vio_vio_0_0_in_context.xdc] for cell 'u_vioDDA/vio_0'
+Finished Parsing XDC File [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.gen/sources_1/bd/vio/ip/vio_vio_0_0/vio_vio_0_0/vio_vio_0_0_in_context.xdc] for cell 'u_vioDDA/vio_0'
+Parsing XDC File [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.gen/sources_1/bd/ila/ip/ila_ila_0_0/ila_ila_0_0/ila_ila_0_0_in_context.xdc] for cell 'u_ilaDDA/ila_0'
+Finished Parsing XDC File [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.gen/sources_1/bd/ila/ip/ila_ila_0_0/ila_ila_0_0/ila_ila_0_0_in_context.xdc] for cell 'u_ilaDDA/ila_0'
+Parsing XDC File [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.srcs/constrs_1/imports/xdc/Arty_Master_v2.xdc]
+Finished Parsing XDC File [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.srcs/constrs_1/imports/xdc/Arty_Master_v2.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.srcs/constrs_1/imports/xdc/Arty_Master_v2.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_design_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/top_design_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.runs/synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2114.527 ; gain = 0.000 ; free physical = 673 ; free virtual = 27006
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2114.527 ; gain = 0.000 ; free physical = 673 ; free virtual = 27006
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 2114.527 ; gain = 636.480 ; free physical = 670 ; free virtual = 27004
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35ticsg324-1L
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 2122.531 ; gain = 644.484 ; free physical = 670 ; free virtual = 27004
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property KEEP_HIERARCHY = SOFT for u_vioDDA. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for u_vioDDA/vio_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for u_ilaDDA. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for u_ilaDDA/ila_0. (constraint file  auto generated constraint).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 2122.531 ; gain = 644.484 ; free physical = 670 ; free virtual = 27000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:22 ; elapsed = 00:00:22 . Memory (MB): peak = 2122.531 ; gain = 644.484 ; free physical = 670 ; free virtual = 27000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   17 Bit       Adders := 3     
++---Registers : 
+	               20 Bit    Registers := 1     
+	               18 Bit    Registers := 2     
+	               16 Bit    Registers := 1     
+	               13 Bit    Registers := 4     
+	               12 Bit    Registers := 1     
+	                8 Bit    Registers := 17    
++---Muxes : 
+	   2 Input    8 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+DSP Report: Generating DSP u_filtro_fir/sum_d_reg[6], operation Mode is: (C:0x0)'+(A''*(B:0x3))'.
+DSP Report: register u_filtro_fir/prod_d_reg[11] is absorbed into DSP u_filtro_fir/sum_d_reg[6].
+DSP Report: register u_filtro_fir/register_reg[9] is absorbed into DSP u_filtro_fir/sum_d_reg[6].
+DSP Report: register u_filtro_fir/register_reg[10] is absorbed into DSP u_filtro_fir/sum_d_reg[6].
+DSP Report: register u_filtro_fir/sum_d_reg[6] is absorbed into DSP u_filtro_fir/sum_d_reg[6].
+DSP Report: register u_filtro_fir/prod_d_reg[10] is absorbed into DSP u_filtro_fir/sum_d_reg[6].
+DSP Report: operator u_filtro_fir/sum[6] is absorbed into DSP u_filtro_fir/sum_d_reg[6].
+DSP Report: operator u_filtro_fir/prod[10] is absorbed into DSP u_filtro_fir/sum_d_reg[6].
+DSP Report: Generating DSP u_filtro_fir/sum_d_reg[3], operation Mode is: (C'+(A''*(B:0x3))')'.
+DSP Report: register u_filtro_fir/register_reg[3] is absorbed into DSP u_filtro_fir/sum_d_reg[3].
+DSP Report: register u_filtro_fir/register_reg[4] is absorbed into DSP u_filtro_fir/sum_d_reg[3].
+DSP Report: register u_filtro_fir/prod_d_reg[5] is absorbed into DSP u_filtro_fir/sum_d_reg[3].
+DSP Report: register u_filtro_fir/sum_d_reg[3] is absorbed into DSP u_filtro_fir/sum_d_reg[3].
+DSP Report: register u_filtro_fir/prod_d_reg[4] is absorbed into DSP u_filtro_fir/sum_d_reg[3].
+DSP Report: operator u_filtro_fir/sum[3] is absorbed into DSP u_filtro_fir/sum_d_reg[3].
+DSP Report: operator u_filtro_fir/prod[4] is absorbed into DSP u_filtro_fir/sum_d_reg[3].
+DSP Report: Generating DSP u_filtro_fir/prod_d_reg[6], operation Mode is: (A''*(B:0xd))'.
+DSP Report: register u_filtro_fir/register_reg[5] is absorbed into DSP u_filtro_fir/prod_d_reg[6].
+DSP Report: register u_filtro_fir/register_reg[6] is absorbed into DSP u_filtro_fir/prod_d_reg[6].
+DSP Report: register u_filtro_fir/prod_d_reg[6] is absorbed into DSP u_filtro_fir/prod_d_reg[6].
+DSP Report: operator u_filtro_fir/prod[6] is absorbed into DSP u_filtro_fir/prod_d_reg[6].
+DSP Report: Generating DSP u_filtro_fir/sum_d_reg[4], operation Mode is: (PCIN+(ACIN2*(B:0x10))')'.
+DSP Report: register u_filtro_fir/register_reg[7] is absorbed into DSP u_filtro_fir/sum_d_reg[4].
+DSP Report: register u_filtro_fir/sum_d_reg[4] is absorbed into DSP u_filtro_fir/sum_d_reg[4].
+DSP Report: register u_filtro_fir/prod_d_reg[7] is absorbed into DSP u_filtro_fir/sum_d_reg[4].
+DSP Report: operator u_filtro_fir/sum[4] is absorbed into DSP u_filtro_fir/sum_d_reg[4].
+DSP Report: operator u_filtro_fir/prod[7] is absorbed into DSP u_filtro_fir/sum_d_reg[4].
+DSP Report: Generating DSP u_filtro_fir/sum_d_reg[5], operation Mode is: (C'+(ACIN2*(B:0xd))')'.
+DSP Report: register u_filtro_fir/prod_d_reg[9] is absorbed into DSP u_filtro_fir/sum_d_reg[5].
+DSP Report: register u_filtro_fir/register_reg[8] is absorbed into DSP u_filtro_fir/sum_d_reg[5].
+DSP Report: register u_filtro_fir/sum_d_reg[5] is absorbed into DSP u_filtro_fir/sum_d_reg[5].
+DSP Report: register u_filtro_fir/prod_d_reg[8] is absorbed into DSP u_filtro_fir/sum_d_reg[5].
+DSP Report: operator u_filtro_fir/sum[5] is absorbed into DSP u_filtro_fir/sum_d_reg[5].
+DSP Report: operator u_filtro_fir/prod[8] is absorbed into DSP u_filtro_fir/sum_d_reg[5].
+DSP Report: Generating DSP u_filtro_fir/sum3, operation Mode is: PCIN+A2:B2+C'.
+DSP Report: register u_filtro_fir/sum3 is absorbed into DSP u_filtro_fir/sum3.
+DSP Report: register u_filtro_fir/sum3 is absorbed into DSP u_filtro_fir/sum3.
+DSP Report: register u_filtro_fir/sum3 is absorbed into DSP u_filtro_fir/sum3.
+DSP Report: operator u_filtro_fir/sum3 is absorbed into DSP u_filtro_fir/sum3.
+DSP Report: Generating DSP u_filtro_fir/sum3, operation Mode is: PCIN+A'':B''+C'.
+DSP Report: register u_filtro_fir/sum3 is absorbed into DSP u_filtro_fir/sum3.
+DSP Report: register u_filtro_fir/sum3 is absorbed into DSP u_filtro_fir/sum3.
+DSP Report: register u_filtro_fir/sum3 is absorbed into DSP u_filtro_fir/sum3.
+DSP Report: register u_filtro_fir/sum3 is absorbed into DSP u_filtro_fir/sum3.
+DSP Report: register u_filtro_fir/sum3 is absorbed into DSP u_filtro_fir/sum3.
+DSP Report: operator u_filtro_fir/sum3 is absorbed into DSP u_filtro_fir/sum3.
+DSP Report: Generating DSP u_filtro_fir/sum3, operation Mode is: PCIN+A:B+C.
+DSP Report: operator u_filtro_fir/sum3 is absorbed into DSP u_filtro_fir/sum3.
+DSP Report: Generating DSP u_filtro_fir/sum3_d_reg, operation Mode is: (PCIN+A:B)'.
+DSP Report: register u_filtro_fir/sum3_d_reg is absorbed into DSP u_filtro_fir/sum3_d_reg.
+DSP Report: operator u_filtro_fir/sum3 is absorbed into DSP u_filtro_fir/sum3_d_reg.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:25 ; elapsed = 00:00:25 . Memory (MB): peak = 2122.531 ; gain = 644.484 ; free physical = 629 ; free virtual = 26964
+---------------------------------------------------------------------------------
+ Sort Area is  u_filtro_fir/prod_d_reg[6]_0 : 0 0 : 117 976 : Used 1 time 0
+ Sort Area is  u_filtro_fir/prod_d_reg[6]_0 : 0 1 : 130 976 : Used 1 time 0
+ Sort Area is  u_filtro_fir/prod_d_reg[6]_0 : 0 2 : 191 976 : Used 1 time 0
+ Sort Area is  u_filtro_fir/prod_d_reg[6]_0 : 0 3 : 242 976 : Used 1 time 0
+ Sort Area is  u_filtro_fir/prod_d_reg[6]_0 : 0 4 : 296 976 : Used 1 time 0
+ Sort Area is  u_filtro_fir/sum_d_reg[3]_6 : 0 0 : 151 302 : Used 1 time 0
+ Sort Area is  u_filtro_fir/sum_d_reg[3]_6 : 0 1 : 151 302 : Used 1 time 0
+ Sort Area is  u_filtro_fir/sum_d_reg[6]_9 : 0 0 : 157 240 : Used 1 time 0
+ Sort Area is  u_filtro_fir/sum_d_reg[6]_9 : 0 1 : 83 240 : Used 1 time 0
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++------------+---------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping               | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+---------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|top_design  | (C:0x0)'+(A''*(B:0x3))'   | 8      | 3      | 16     | -      | 17     | 2    | 0    | 1    | -    | -     | 1    | 1    | 
+|filtro_fir  | (C'+(A''*(B:0x3))')'      | 8      | 3      | 13     | -      | 17     | 2    | 0    | 1    | -    | -     | 1    | 1    | 
+|top_design  | (A''*(B:0xd))'            | 8      | 5      | -      | -      | 13     | 2    | 0    | -    | -    | -     | 1    | 0    | 
+|top_design  | (PCIN+(ACIN2*(B:0x10))')' | 8      | 6      | -      | -      | 17     | 1    | 0    | -    | -    | -     | 1    | 1    | 
+|filtro_fir  | (C'+(ACIN2*(B:0xd))')'    | 8      | 5      | 13     | -      | 17     | 1    | 0    | 1    | -    | -     | 1    | 1    | 
+|top_design  | PCIN+A2:B2+C'             | 30     | 18     | 48     | -      | -1     | 1    | 1    | 1    | -    | -     | 0    | 0    | 
+|top_design  | PCIN+A'':B''+C'           | 30     | 18     | 48     | -      | -1     | 2    | 2    | 1    | -    | -     | 0    | 0    | 
+|top_design  | PCIN+A:B+C                | 30     | 18     | 20     | -      | -1     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|filtro_fir  | (PCIN+A:B)'               | 2      | 18     | -      | -      | -1     | 0    | 0    | -    | -    | -     | 0    | 1    | 
++------------+---------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:36 ; elapsed = 00:00:37 . Memory (MB): peak = 2219.531 ; gain = 741.484 ; free physical = 502 ; free virtual = 26837
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:36 ; elapsed = 00:00:37 . Memory (MB): peak = 2221.531 ; gain = 743.484 ; free physical = 494 ; free virtual = 26829
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:37 ; elapsed = 00:00:37 . Memory (MB): peak = 2232.555 ; gain = 754.508 ; free physical = 486 ; free virtual = 26821
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-3295] tying undriven pin u_ilaDDA:probe0_0[7] to constant 0
+WARNING: [Synth 8-3295] tying undriven pin u_ilaDDA:probe0_0[6] to constant 0
+WARNING: [Synth 8-3295] tying undriven pin u_ilaDDA:probe0_0[5] to constant 0
+WARNING: [Synth 8-3295] tying undriven pin u_ilaDDA:probe0_0[4] to constant 0
+WARNING: [Synth 8-3295] tying undriven pin u_ilaDDA:probe0_0[3] to constant 0
+WARNING: [Synth 8-3295] tying undriven pin u_ilaDDA:probe0_0[2] to constant 0
+WARNING: [Synth 8-3295] tying undriven pin u_ilaDDA:probe0_0[1] to constant 0
+WARNING: [Synth 8-3295] tying undriven pin u_ilaDDA:probe0_0[0] to constant 0
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:43 ; elapsed = 00:00:44 . Memory (MB): peak = 2403.367 ; gain = 925.320 ; free physical = 662 ; free virtual = 26696
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:43 ; elapsed = 00:00:44 . Memory (MB): peak = 2403.367 ; gain = 925.320 ; free physical = 662 ; free virtual = 26696
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:43 ; elapsed = 00:00:44 . Memory (MB): peak = 2403.367 ; gain = 925.320 ; free physical = 662 ; free virtual = 26696
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:43 ; elapsed = 00:00:44 . Memory (MB): peak = 2403.367 ; gain = 925.320 ; free physical = 662 ; free virtual = 26696
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:43 ; elapsed = 00:00:44 . Memory (MB): peak = 2403.367 ; gain = 925.320 ; free physical = 662 ; free virtual = 26696
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:43 ; elapsed = 00:00:44 . Memory (MB): peak = 2403.367 ; gain = 925.320 ; free physical = 662 ; free virtual = 26696
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++------------+-----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping     | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+-----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|top_design  | (C'+(A''*B)')'  | 0      | 2      | 0      | -      | 0      | 2    | 0    | 1    | -    | -     | 1    | 1    | 
+|filtro_fir  | (C'+(A''*B)')'  | 0      | 2      | 0      | -      | 0      | 2    | 0    | 1    | -    | -     | 1    | 1    | 
+|top_design  | (A''*B)'        | 0      | 4      | -      | -      | 0      | 2    | 0    | -    | -    | -     | 0    | 1    | 
+|top_design  | (PCIN+(A'*B)')' | 0      | 5      | -      | -      | 17     | 1    | 0    | -    | -    | -     | 1    | 1    | 
+|filtro_fir  | (C'+(A'*B)')'   | 0      | 4      | 0      | -      | 0      | 1    | 0    | 1    | -    | -     | 1    | 1    | 
+|top_design  | PCIN+A':B'+C'   | 30     | 18     | -      | -      | 0      | 1    | 1    | -    | -    | -     | 0    | 0    | 
+|top_design  | PCIN+A'':B''+C' | 0      | 0      | -      | -      | 20     | 2    | 2    | -    | -    | -     | 0    | 0    | 
+|top_design  | PCIN+A:B+C      | 30     | 18     | -      | -      | 20     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|filtro_fir  | (PCIN+A:B)'     | 30     | 18     | -      | -      | 20     | 0    | 0    | -    | -    | -     | 0    | 1    | 
++------------+-----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++------+--------------+----------+
+|      |BlackBox name |Instances |
++------+--------------+----------+
+|1     |ila_ila_0_0   |         1|
+|2     |vio_vio_0_0   |         1|
++------+--------------+----------+
+
+Report Cell Usage: 
++------+----------+------+
+|      |Cell      |Count |
++------+----------+------+
+|1     |ila_ila_0 |     1|
+|2     |vio_vio_0 |     1|
+|3     |BUFG      |     1|
+|4     |CARRY4    |    15|
+|5     |DSP48E1   |     9|
+|12    |LUT1      |     1|
+|13    |LUT4      |     1|
+|14    |LUT6      |     7|
+|15    |IBUF      |     1|
++------+----------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:43 ; elapsed = 00:00:44 . Memory (MB): peak = 2403.367 ; gain = 925.320 ; free physical = 662 ; free virtual = 26696
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 9 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:41 ; elapsed = 00:00:42 . Memory (MB): peak = 2403.367 ; gain = 795.512 ; free physical = 662 ; free virtual = 26696
+Synthesis Optimization Complete : Time (s): cpu = 00:00:43 ; elapsed = 00:00:44 . Memory (MB): peak = 2403.375 ; gain = 925.320 ; free physical = 662 ; free virtual = 26696
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2403.375 ; gain = 0.000 ; free physical = 662 ; free virtual = 26695
+INFO: [Netlist 29-17] Analyzing 24 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2403.375 ; gain = 0.000 ; free physical = 689 ; free virtual = 26722
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: a4c05d48
+INFO: [Common 17-83] Releasing license: Synthesis
+37 Infos, 30 Warnings, 1 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:01 ; elapsed = 00:00:57 . Memory (MB): peak = 2403.375 ; gain = 1025.898 ; free physical = 689 ; free virtual = 26722
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1743.220; main = 1600.347; forked = 267.812
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3246.566; main = 2403.371; forked = 946.008
+INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2427.379 ; gain = 0.000 ; free physical = 688 ; free virtual = 26722
+INFO: [Common 17-1381] The checkpoint '/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtro_fir_vio_ila/filtro_fir_vio_ila.runs/synth_1/top_design.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file top_design_utilization_synth.rpt -pb top_design_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sun Oct 26 15:05:39 2025...

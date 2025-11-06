@@ -26,7 +26,7 @@ module tb_filter_iir();
    always #10 clk = ~clk;   
    
    initial 
-     begin
+   begin
 
 	reset = 1;
 	clk   = 0;
@@ -39,35 +39,35 @@ module tb_filter_iir();
 	#40;
 	
 	`ifdef OPTION1
-        for (i=0;i<4000;i=i+1) begin  
-           aux1 = (0.5*$sin(2.0*3.1415926*i*15000.0/48000.0)+$sin(2.0*3.1415926*i*1000.0/48000.0))*(2**8);
-           x1   = aux1;
-           #10;
-           //@(posedge clk);
-         end
-    `elsif OPTION2
-        #40000;
-    `endif
+      for (i=0;i<4000;i=i+1) begin  
+         aux1 = (0.5*$sin(2.0*3.1415926*i*15000.0/48000.0)+$sin(2.0*3.1415926*i*1000.0/48000.0))*(2**8);
+         x1   = aux1;
+         #10;
+         //@(posedge clk);
+      end
+   `elsif OPTION2
+      #40000;
+   `endif
 	
 	
 	$display("Simulation Finished");
 	$display("");
 	$finish;
-     end // initial begin
+   end // initial begin
 
-    `ifdef OPTION2
-       always@(posedge clk)begin
-          if(!reset) begin
-             iptr <= 0;
-             aux1 <= 0;
-             x1   <= 0;
-          end 
-          else begin
-             iptr <= iptr + 1;
-             aux1 <= (0.5*$sin(2.0*3.1415926*iptr*15000.0/48000.0)+$sin(2.0*3.1415926*iptr*1000.0/48000.0))*(2**8);
-             x1    <= aux1;
-          end
-       end
-     `endif
+   `ifdef OPTION2
+      always@(posedge clk)begin
+         if(!reset) begin
+            iptr <= 0;
+            aux1 <= 0;
+            x1   <= 0;
+         end 
+         else begin
+            iptr <= iptr + 1;
+            aux1 <= (0.5*$sin(2.0*3.1415926*iptr*15000.0/48000.0)+$sin(2.0*3.1415926*iptr*1000.0/48000.0))*(2**8);
+            x1    <= aux1;
+         end
+      end
+    `endif
      
 endmodule

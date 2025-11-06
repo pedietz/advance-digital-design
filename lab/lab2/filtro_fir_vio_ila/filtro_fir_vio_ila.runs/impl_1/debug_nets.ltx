@@ -1,0 +1,190 @@
+{
+    "ltx_root": {
+        "version": 4,
+        "minor": 0,
+        "ltx_data": [
+            {
+                "name": "EDA_PROBESET",
+                "active": true,
+                "debug_cores": [
+                    {
+                        "type": "XSDB_V3",
+                        "name": "dbg_hub",
+                        "spec": "labtools_xsdbm_v3",
+                        "clk_input_freq_hz": "100000000"
+                    },
+                    {
+                        "type": "ILA_V3",
+                        "name": "u_ilaDDA/ila_0",
+                        "spec": "labtools_ila_v6",
+                        "ipName": "ila",
+                        "core_location": {
+                            "user_chain": 1,
+                            "slave_index": 0,
+                            "bscan_switch_index": 0
+                        },
+                        "uuid": "B5245AF6EA2A526389BF56C27B3DA474",
+                        "pins": [
+                            {
+                                "name": "probe0",
+                                "id": 0,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 7,
+                                "portIndex": 0,
+                                "nets": [
+                                    {
+                                        "name": "u_ilaDDA/probe0_0",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "u_ilaDDA/probe0_0[7]"
+                                            },
+                                            {
+                                                "name": "u_ilaDDA/probe0_0[6]"
+                                            },
+                                            {
+                                                "name": "u_ilaDDA/probe0_0[5]"
+                                            },
+                                            {
+                                                "name": "u_ilaDDA/probe0_0[4]"
+                                            },
+                                            {
+                                                "name": "u_ilaDDA/probe0_0[3]"
+                                            },
+                                            {
+                                                "name": "u_ilaDDA/probe0_0[2]"
+                                            },
+                                            {
+                                                "name": "u_ilaDDA/probe0_0[1]"
+                                            },
+                                            {
+                                                "name": "u_ilaDDA/probe0_0[0]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe1",
+                                "id": 1,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 7,
+                                "portIndex": 1,
+                                "nets": [
+                                    {
+                                        "name": "u_ilaDDA/probe1_0",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "u_ilaDDA/probe1_0[7]"
+                                            },
+                                            {
+                                                "name": "u_ilaDDA/probe1_0[6]"
+                                            },
+                                            {
+                                                "name": "u_ilaDDA/probe1_0[5]"
+                                            },
+                                            {
+                                                "name": "u_ilaDDA/probe1_0[4]"
+                                            },
+                                            {
+                                                "name": "u_ilaDDA/probe1_0[3]"
+                                            },
+                                            {
+                                                "name": "u_ilaDDA/probe1_0[2]"
+                                            },
+                                            {
+                                                "name": "u_ilaDDA/probe1_0[1]"
+                                            },
+                                            {
+                                                "name": "u_ilaDDA/probe1_0[0]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "VIO_V2",
+                        "name": "u_vioDDA/vio_0",
+                        "spec": "labtools_vio_v3",
+                        "ipName": "vio",
+                        "core_location": {
+                            "user_chain": 1,
+                            "slave_index": 1,
+                            "bscan_switch_index": 0
+                        },
+                        "uuid": "C745B273E6605F0C87C46B34DF62800E",
+                        "pins": [
+                            {
+                                "name": "probe_in0",
+                                "id": 2,
+                                "type": "DATA",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 7,
+                                "portIndex": 0,
+                                "nets": [
+                                    {
+                                        "name": "u_vioDDA/probe_in0_0_1",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "u_vioDDA/probe_in0_0_1[7]"
+                                            },
+                                            {
+                                                "name": "u_vioDDA/probe_in0_0_1[6]"
+                                            },
+                                            {
+                                                "name": "u_vioDDA/probe_in0_0_1[5]"
+                                            },
+                                            {
+                                                "name": "u_vioDDA/probe_in0_0_1[4]"
+                                            },
+                                            {
+                                                "name": "u_vioDDA/probe_in0_0_1[3]"
+                                            },
+                                            {
+                                                "name": "u_vioDDA/probe_in0_0_1[2]"
+                                            },
+                                            {
+                                                "name": "u_vioDDA/probe_in0_0_1[1]"
+                                            },
+                                            {
+                                                "name": "u_vioDDA/probe_in0_0_1[0]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe_out0",
+                                "id": 3,
+                                "type": "DATA",
+                                "direction": "OUT",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 0,
+                                "nets": [
+                                    {
+                                        "name": "u_vioDDA/vio_0_probe_out0",
+                                        "isBus": false
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

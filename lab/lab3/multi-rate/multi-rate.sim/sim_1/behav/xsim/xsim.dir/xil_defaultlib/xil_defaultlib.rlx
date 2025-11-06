@@ -1,0 +1,16 @@
+0.7
+2020.2
+Mar  6 2025
+19:11:57
+/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/multi-rate/multi-rate.sim/sim_1/behav/xsim/glbl.v,1734094861,verilog,,,,glbl,,,,,,,,
+/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/debug/bram.v,1760182550,verilog,,,,bram,,,,,,,,
+/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/debug/ram_fsm.v,1760182550,verilog,,,,ram_fsm,,,,,,,,
+/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/debug/ram_save.v,1760182550,verilog,,,,ram_save,,,,,,,,
+/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/include/artyc_include.v,1760996589,verilog,,,,,,,,,,,,
+/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/parallel_prbs_gen/prbsx.v,1760182550,verilog,,,,prbsx,,,,,,,,
+/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/srrc/tx_fcsg.v,1760182550,verilog,,,,tx_fcsg,,,,,,,,
+/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/srrc/tx_srrc.v,1760182550,verilog,,,/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/srrc/tx_srrc_coef.v,tx_srrc,,,,,,,,
+/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/srrc/tx_srrc_coef.v,1760182550,verilog,,,,,,,,,,,,
+/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/top_phy/fpga_files.v,1760996491,verilog,,,/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/include/artyc_include.v;/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/parallel_prbs_gen/prbsx.v;/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/debug/bram.v;/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/debug/ram_fsm.v;/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/debug/ram_save.v;/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/srrc/tx_fcsg.v;/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/srrc/tx_srrc.v,,,,,,,,,
+/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/top_phy/tb_top_phy_all.v,1760996517,verilog,,,/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/include/artyc_include.v,tb_top_phy_all,,,../../../../../rtl2025/debug;../../../../../rtl2025/include;../../../../../rtl2025/parallel_prbs_gen;../../../../../rtl2025/srrc;../../../../../rtl2025/top_phy,,,,,
+/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/top_phy/top_phy_all.v,1760996537,verilog,,/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/top_phy/tb_top_phy_all.v,/home/pdietz/Repositories/advance-digital-design-course/lab/lab3/rtl2025/top_phy/fpga_files.v,top_phy_all,,,../../../../../rtl2025/debug;../../../../../rtl2025/include;../../../../../rtl2025/parallel_prbs_gen;../../../../../rtl2025/srrc;../../../../../rtl2025/top_phy,,,,,

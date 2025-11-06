@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_top_phy_all_behav/xsimk -simmode gui -wdb tb_top_phy_all_behav.wdb -simrunnum 0 -socket 53167
+Design successfully loaded
+Design Loading Memory Usage: 190740 KB (Peak: 190748 KB)
+Design Loading CPU Usage: 1910 ms
+Simulation completed
+Simulation Memory Usage: 276968 KB (Peak: 330008 KB)
+Simulation CPU Usage: 2160 ms

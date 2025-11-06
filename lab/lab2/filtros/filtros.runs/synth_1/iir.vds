@@ -1,0 +1,378 @@
+#-----------------------------------------------------------
+# Vivado v2024.2.2 (64-bit)
+# SW Build 6060944 on Thu Mar 06 19:10:09 MST 2025
+# IP Build 6050500 on Thu Mar  6 23:33:39 MST 2025
+# SharedData Build 6060542 on Thu Mar 06 10:31:07 MST 2025
+# Start of session at: Sun Oct 26 02:10:24 2025
+# Process ID         : 53527
+# Current directory  : /home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtros/filtros.runs/synth_1
+# Command line       : vivado -log iir.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source iir.tcl
+# Log file           : /home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtros/filtros.runs/synth_1/iir.vds
+# Journal file       : /home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtros/filtros.runs/synth_1/vivado.jou
+# Running On         : pop-os
+# Platform           : Pop
+# Operating System   : Pop!_OS 22.04 LTS
+# Processor Detail   : Intel(R) Core(TM) i5-7200U CPU @ 2.50GHz
+# CPU Frequency      : 2500.003 MHz
+# CPU Physical cores : 2
+# CPU Logical cores  : 4
+# Host memory        : 16516 MB
+# Swap memory        : 20810 MB
+# Total Virtual      : 37326 MB
+# Available Virtual  : 32150 MB
+#-----------------------------------------------------------
+source iir.tcl -notrace
+Command: synth_design -top iir -part xc7a35ticsg324-1L
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Device 21-403] Loading part xc7a35ticsg324-1L
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 53586
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 1860.777 ; gain = 430.770 ; free physical = 1942 ; free virtual = 29561
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'iir' [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtros/filtros.srcs/sources_1/imports/src/iir/iir.v:56]
+INFO: [Synth 8-6155] done synthesizing module 'iir' (0#1) [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtros/filtros.srcs/sources_1/imports/src/iir/iir.v:56]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1929.746 ; gain = 499.738 ; free physical = 1893 ; free virtual = 29515
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1947.559 ; gain = 517.551 ; free physical = 1893 ; free virtual = 29515
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1947.559 ; gain = 517.551 ; free physical = 1893 ; free virtual = 29515
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 1947.559 ; gain = 0.000 ; free physical = 1893 ; free virtual = 29515
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtros/filtros.srcs/constrs_1/imports/src/Arty_Master_v2.xdc]
+WARNING: [Vivado 12-584] No ports matched 'clock'. [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtros/filtros.srcs/constrs_1/imports/src/Arty_Master_v2.xdc:8]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtros/filtros.srcs/constrs_1/imports/src/Arty_Master_v2.xdc:8]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'clock'. [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtros/filtros.srcs/constrs_1/imports/src/Arty_Master_v2.xdc:9]
+CRITICAL WARNING: [Vivado 12-4739] create_clock:No valid object(s) found for '-objects [get_ports clock]'. [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtros/filtros.srcs/constrs_1/imports/src/Arty_Master_v2.xdc:9]
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+Finished Parsing XDC File [/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtros/filtros.srcs/constrs_1/imports/src/Arty_Master_v2.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2099.309 ; gain = 0.000 ; free physical = 1901 ; free virtual = 29537
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2099.309 ; gain = 0.000 ; free physical = 1901 ; free virtual = 29538
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2099.309 ; gain = 669.301 ; free physical = 1925 ; free virtual = 29561
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35ticsg324-1L
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2107.312 ; gain = 677.305 ; free physical = 1925 ; free virtual = 29561
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2107.312 ; gain = 677.305 ; free physical = 1925 ; free virtual = 29561
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 2107.312 ; gain = 677.305 ; free physical = 1925 ; free virtual = 29562
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   6 Input   64 Bit       Adders := 3     
++---Registers : 
+	               64 Bit    Registers := 8     
++---Multipliers : 
+	              15x64  Multipliers := 3     
+	              14x64  Multipliers := 3     
+	              22x64  Multipliers := 3     
+	              21x64  Multipliers := 3     
+	              14x32  Multipliers := 3     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+DSP Report: Generating DSP a_out_s11, operation Mode is: (A:0x3fe18300)*B.
+DSP Report: operator a_out_s11 is absorbed into DSP a_out_s11.
+DSP Report: operator a_out_s11 is absorbed into DSP a_out_s11.
+DSP Report: Generating DSP a_out_s11, operation Mode is: (A:0x3fe18300)*B.
+DSP Report: operator a_out_s11 is absorbed into DSP a_out_s11.
+DSP Report: operator a_out_s11 is absorbed into DSP a_out_s11.
+DSP Report: Generating DSP a_out_s11, operation Mode is: (PCIN>>17)+(A:0x3fe18300)*B.
+DSP Report: operator a_out_s11 is absorbed into DSP a_out_s11.
+DSP Report: operator a_out_s11 is absorbed into DSP a_out_s11.
+DSP Report: Generating DSP a_out_s10, operation Mode is: (A:0xed340)*B.
+DSP Report: operator a_out_s10 is absorbed into DSP a_out_s10.
+DSP Report: operator a_out_s10 is absorbed into DSP a_out_s10.
+DSP Report: Generating DSP a_out_s10, operation Mode is: (A:0xed340)*B.
+DSP Report: operator a_out_s10 is absorbed into DSP a_out_s10.
+DSP Report: operator a_out_s10 is absorbed into DSP a_out_s10.
+DSP Report: Generating DSP a_out_s10, operation Mode is: (PCIN>>17)+(A:0xed340)*B.
+DSP Report: operator a_out_s10 is absorbed into DSP a_out_s10.
+DSP Report: operator a_out_s10 is absorbed into DSP a_out_s10.
+DSP Report: Generating DSP a_out_s21, operation Mode is: (A:0x3fe355c0)*B.
+DSP Report: operator a_out_s21 is absorbed into DSP a_out_s21.
+DSP Report: operator a_out_s21 is absorbed into DSP a_out_s21.
+DSP Report: Generating DSP a_out_s21, operation Mode is: (A:0x3fe355c0)*B.
+DSP Report: operator a_out_s21 is absorbed into DSP a_out_s21.
+DSP Report: operator a_out_s21 is absorbed into DSP a_out_s21.
+DSP Report: Generating DSP a_out_s21, operation Mode is: (PCIN>>17)+(A:0x3fe355c0)*B.
+DSP Report: operator a_out_s21 is absorbed into DSP a_out_s21.
+DSP Report: operator a_out_s21 is absorbed into DSP a_out_s21.
+DSP Report: Generating DSP a_out_s20, operation Mode is: (A:0xcfb40)*B.
+DSP Report: operator a_out_s20 is absorbed into DSP a_out_s20.
+DSP Report: operator a_out_s20 is absorbed into DSP a_out_s20.
+DSP Report: Generating DSP a_out_s20, operation Mode is: (A:0xcfb40)*B.
+DSP Report: operator a_out_s20 is absorbed into DSP a_out_s20.
+DSP Report: operator a_out_s20 is absorbed into DSP a_out_s20.
+DSP Report: Generating DSP a_out_s20, operation Mode is: (PCIN>>17)+(A:0xcfb40)*B.
+DSP Report: operator a_out_s20 is absorbed into DSP a_out_s20.
+DSP Report: operator a_out_s20 is absorbed into DSP a_out_s20.
+DSP Report: Generating DSP a_out_s31, operation Mode is: (A:0x3fe44ac0)*B.
+DSP Report: operator a_out_s31 is absorbed into DSP a_out_s31.
+DSP Report: operator a_out_s31 is absorbed into DSP a_out_s31.
+DSP Report: Generating DSP a_out_s31, operation Mode is: (PCIN>>17)+(A:0x3fe44ac0)*B.
+DSP Report: operator a_out_s31 is absorbed into DSP a_out_s31.
+DSP Report: operator a_out_s31 is absorbed into DSP a_out_s31.
+DSP Report: Generating DSP a_out_s31, operation Mode is: (A:0x3fe44ac0)*B.
+DSP Report: operator a_out_s31 is absorbed into DSP a_out_s31.
+DSP Report: operator a_out_s31 is absorbed into DSP a_out_s31.
+DSP Report: Generating DSP a_out_s31, operation Mode is: (PCIN>>17)+(A:0x3fe44ac0)*B.
+DSP Report: operator a_out_s31 is absorbed into DSP a_out_s31.
+DSP Report: operator a_out_s31 is absorbed into DSP a_out_s31.
+DSP Report: Generating DSP a_out_s30, operation Mode is: (A:0xc0380)*B.
+DSP Report: operator a_out_s30 is absorbed into DSP a_out_s30.
+DSP Report: operator a_out_s30 is absorbed into DSP a_out_s30.
+DSP Report: Generating DSP a_out_s30, operation Mode is: (A:0xc0380)*B.
+DSP Report: operator a_out_s30 is absorbed into DSP a_out_s30.
+DSP Report: operator a_out_s30 is absorbed into DSP a_out_s30.
+DSP Report: Generating DSP a_out_s30, operation Mode is: (PCIN>>17)+(A:0xc0380)*B.
+DSP Report: operator a_out_s30 is absorbed into DSP a_out_s30.
+DSP Report: operator a_out_s30 is absorbed into DSP a_out_s30.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:31 ; elapsed = 00:00:31 . Memory (MB): peak = 2107.312 ; gain = 677.305 ; free physical = 1924 ; free virtual = 29570
+---------------------------------------------------------------------------------
+ Sort Area is  a_out_s10_0 : 0 0 : 1730 3479 : Used 1 time 0
+ Sort Area is  a_out_s10_0 : 0 1 : 1749 3479 : Used 1 time 0
+ Sort Area is  a_out_s20_8 : 0 0 : 1730 3479 : Used 1 time 0
+ Sort Area is  a_out_s20_8 : 0 1 : 1749 3479 : Used 1 time 0
+ Sort Area is  a_out_s30_c : 0 0 : 1730 3479 : Used 1 time 0
+ Sort Area is  a_out_s30_c : 0 1 : 1749 3479 : Used 1 time 0
+ Sort Area is  a_out_s31_f : 0 0 : 1455 3119 : Used 1 time 0
+ Sort Area is  a_out_s31_f : 0 1 : 1664 3119 : Used 1 time 0
+ Sort Area is  a_out_s11_4 : 0 0 : 1455 2929 : Used 1 time 0
+ Sort Area is  a_out_s11_4 : 0 1 : 1474 2929 : Used 1 time 0
+ Sort Area is  a_out_s21_a : 0 0 : 1455 2929 : Used 1 time 0
+ Sort Area is  a_out_s21_a : 0 1 : 1474 2929 : Used 1 time 0
+ Sort Area is  a_out_s31_e : 0 0 : 1455 2929 : Used 1 time 0
+ Sort Area is  a_out_s31_e : 0 1 : 1474 2929 : Used 1 time 0
+ Sort Area is  a_out_s10_3 : 0 0 : 1730 1730 : Used 1 time 0
+ Sort Area is  a_out_s20_9 : 0 0 : 1730 1730 : Used 1 time 0
+ Sort Area is  a_out_s30_d : 0 0 : 1730 1730 : Used 1 time 0
+ Sort Area is  a_out_s11_7 : 0 0 : 1455 1455 : Used 1 time 0
+ Sort Area is  a_out_s21_b : 0 0 : 1455 1455 : Used 1 time 0
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++------------+-----------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping                 | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+-----------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|iir         | (A:0x3fe18300)*B            | 22     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | (A:0x3fe18300)*B            | 22     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | (PCIN>>17)+(A:0x3fe18300)*B | 22     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | (A:0xed340)*B               | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | (A:0xed340)*B               | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | (PCIN>>17)+(A:0xed340)*B    | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | (A:0x3fe355c0)*B            | 22     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | (A:0x3fe355c0)*B            | 22     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | (PCIN>>17)+(A:0x3fe355c0)*B | 22     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | (A:0xcfb40)*B               | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | (A:0xcfb40)*B               | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | (PCIN>>17)+(A:0xcfb40)*B    | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | (A:0x3fe44ac0)*B            | 22     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | (PCIN>>17)+(A:0x3fe44ac0)*B | 22     | 13     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | (A:0x3fe44ac0)*B            | 22     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | (PCIN>>17)+(A:0x3fe44ac0)*B | 22     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | (A:0xc0380)*B               | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | (A:0xc0380)*B               | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | (PCIN>>17)+(A:0xc0380)*B    | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++------------+-----------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:41 ; elapsed = 00:00:42 . Memory (MB): peak = 2172.312 ; gain = 742.305 ; free physical = 1817 ; free virtual = 29470
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:41 ; elapsed = 00:00:42 . Memory (MB): peak = 2173.312 ; gain = 743.305 ; free physical = 1817 ; free virtual = 29470
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:42 ; elapsed = 00:00:43 . Memory (MB): peak = 2199.336 ; gain = 769.328 ; free physical = 1793 ; free virtual = 29446
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:49 ; elapsed = 00:00:50 . Memory (MB): peak = 2352.148 ; gain = 922.141 ; free physical = 1660 ; free virtual = 29314
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:49 ; elapsed = 00:00:50 . Memory (MB): peak = 2352.148 ; gain = 922.141 ; free physical = 1660 ; free virtual = 29314
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:49 ; elapsed = 00:00:50 . Memory (MB): peak = 2352.148 ; gain = 922.141 ; free physical = 1660 ; free virtual = 29314
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:49 ; elapsed = 00:00:50 . Memory (MB): peak = 2352.148 ; gain = 922.141 ; free physical = 1660 ; free virtual = 29314
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:49 ; elapsed = 00:00:50 . Memory (MB): peak = 2352.148 ; gain = 922.141 ; free physical = 1660 ; free virtual = 29314
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:49 ; elapsed = 00:00:50 . Memory (MB): peak = 2352.148 ; gain = 922.141 ; free physical = 1660 ; free virtual = 29314
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++------------+--------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping  | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+--------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|iir         | A*B          | 30     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | A*B          | 30     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | PCIN>>17+A*B | 0      | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | A*B          | 20     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | A*B          | 20     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | PCIN>>17+A*B | 0      | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | A*B          | 30     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | A*B          | 30     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | PCIN>>17+A*B | 0      | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | A*B          | 20     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | A*B          | 20     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | PCIN>>17+A*B | 0      | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | A*B          | 30     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | PCIN>>17+A*B | 0      | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | A*B          | 30     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | PCIN>>17+A*B | 0      | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | A*B          | 20     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | A*B          | 20     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|iir         | PCIN>>17+A*B | 0      | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++------------+--------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+--------+------+
+|      |Cell    |Count |
++------+--------+------+
+|1     |BUFG    |     1|
+|2     |CARRY4  |   496|
+|3     |DSP48E1 |    19|
+|4     |LUT1    |   181|
+|5     |LUT2    |   964|
+|6     |LUT3    |   641|
+|7     |LUT4    |   610|
+|8     |LUT5    |   127|
+|9     |LUT6    |   155|
+|10    |FDCE    |   256|
+|11    |IBUF    |    34|
+|12    |OBUF    |    32|
++------+--------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:49 ; elapsed = 00:00:50 . Memory (MB): peak = 2352.148 ; gain = 922.141 ; free physical = 1660 ; free virtual = 29314
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:47 ; elapsed = 00:00:48 . Memory (MB): peak = 2352.148 ; gain = 770.391 ; free physical = 1656 ; free virtual = 29310
+Synthesis Optimization Complete : Time (s): cpu = 00:00:49 ; elapsed = 00:00:50 . Memory (MB): peak = 2352.156 ; gain = 922.141 ; free physical = 1656 ; free virtual = 29310
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.03 . Memory (MB): peak = 2352.156 ; gain = 0.000 ; free physical = 1773 ; free virtual = 29428
+INFO: [Netlist 29-17] Analyzing 515 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+WARNING: [Netlist 29-101] Netlist 'iir' is not ideal for floorplanning, since the cellview 'iir' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2376.160 ; gain = 0.000 ; free physical = 1772 ; free virtual = 29429
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 41b80599
+INFO: [Common 17-83] Releasing license: Synthesis
+16 Infos, 4 Warnings, 2 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:03 ; elapsed = 00:01:00 . Memory (MB): peak = 2376.160 ; gain = 998.684 ; free physical = 1772 ; free virtual = 29429
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1765.515; main = 1552.435; forked = 269.079
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3298.160; main = 2376.164; forked = 946.008
+INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.12 ; elapsed = 00:00:00.04 . Memory (MB): peak = 2400.172 ; gain = 0.000 ; free physical = 1772 ; free virtual = 29430
+INFO: [Common 17-1381] The checkpoint '/home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtros/filtros.runs/synth_1/iir.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file iir_utilization_synth.rpt -pb iir_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sun Oct 26 02:11:30 2025...

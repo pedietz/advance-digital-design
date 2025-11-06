@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.2.2 (64-bit)
+# SW Build 6060944 on Thu Mar 06 19:10:09 MST 2025
+# IP Build 6050500 on Thu Mar  6 23:33:39 MST 2025
+# SharedData Build 6060542 on Thu Mar 06 10:31:07 MST 2025
+# Start of session at: Sun Oct 26 02:10:24 2025
+# Process ID         : 53527
+# Current directory  : /home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtros/filtros.runs/synth_1
+# Command line       : vivado -log iir.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source iir.tcl
+# Log file           : /home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtros/filtros.runs/synth_1/iir.vds
+# Journal file       : /home/pdietz/Repositories/advance-digital-design-course/lab/lab2/filtros/filtros.runs/synth_1/vivado.jou
+# Running On         : pop-os
+# Platform           : Pop
+# Operating System   : Pop!_OS 22.04 LTS
+# Processor Detail   : Intel(R) Core(TM) i5-7200U CPU @ 2.50GHz
+# CPU Frequency      : 2500.003 MHz
+# CPU Physical cores : 2
+# CPU Logical cores  : 4
+# Host memory        : 16516 MB
+# Swap memory        : 20810 MB
+# Total Virtual      : 37326 MB
+# Available Virtual  : 32150 MB
+#-----------------------------------------------------------
+source iir.tcl -notrace

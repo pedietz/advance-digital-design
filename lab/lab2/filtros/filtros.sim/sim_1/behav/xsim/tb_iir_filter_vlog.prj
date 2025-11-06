@@ -1,0 +1,11 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../filtros.srcs/sources_1/imports/iirv2" \
+"../../../../filtros.srcs/sources_1/imports/iirv2/iir_filter.v" \
+"../../../../filtros.srcs/sources_1/imports/iirv2/iir_top.v" \
+"../../../../filtros.srcs/sim_1/imports/iirv2/tb_iir_filter.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
